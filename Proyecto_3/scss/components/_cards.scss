@@ -1,0 +1,7 @@
+.card{
+    transition: transform $transition;
+
+    &:hover{
+        transform:scale(1.05);
+    }
+}
